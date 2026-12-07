@@ -1,0 +1,25 @@
+# Compiled / build output
+*.class
+bin/
+out/
+target/
+build/
+
+# Browser drivers
+drivers/
+
+# Real environment settings (copy config/locators.properties.example instead)
+config/locators.properties
+*.env
+.env.*
+
+# IDE / OS
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
+test-output/

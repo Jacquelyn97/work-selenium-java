@@ -94,7 +94,7 @@ public class TestFrame extends JFrame {
 		model.setValueAt("1", 1, 6);
 			
 		model.addRow(new Object[0]);
-		model.setValueAt("Total Solids(105°C)", 2, 0);
+		model.setValueAt("Total Solids(105Â°C)", 2, 0);
 		model.setValueAt("2024-01-12", 2, 1);
 		model.setValueAt("", 2, 2);
 		model.setValueAt("Test Spec=", 2, 3);

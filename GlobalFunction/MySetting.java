@@ -17,7 +17,7 @@ public class MySetting {
 	
 	public void setting(WebDriver driver, Scanner input, String divPath, String resultPath) throws InterruptedException, IOException{
 		
-		File src = new File("[C:\\Users\\File\\Name]");
+		File src = new File(System.getProperty("locators.file", "config/locators.properties"));
 		FileInputStream objfile = new FileInputStream(src);
 		Properties obj = new Properties();
 		obj.load(objfile);

@@ -1,0 +1,8 @@
+# Copy this file to config/locators.properties and replace each value with the XPath
+# of the matching element in YOUR test application. Do not commit the real file.
+
+setting.panel.username.xpath=//REPLACE_ME
+setting.panel.mysetting.xpath=//REPLACE_ME
+setting.button.save.xpath=//REPLACE_ME
+setting.button.ok.xpath=//REPLACE_ME
+setting.button.cancel.xpath=//REPLACE_ME

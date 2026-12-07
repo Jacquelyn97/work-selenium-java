@@ -31,43 +31,6 @@ public class Testing {
 	
 	@Test
 	public void editSchedule() throws InterruptedException, IOException {
-//		File src = new File("C:\\Users\\File\\Name");
-//		FileInputStream objfile = new FileInputStream(src);
-//		Properties obj = new Properties();
-//		obj.load(objfile);
-//		
-//		Webdriver webDriverInstance = new Webdriver();
-//		LoginPage lp = new LoginPage();
-//		MySetting myS = new MySetting();
-//		WebDriver driver = webDriverInstance.getWebdriver();
-//		Scanner input = new Scanner(System.in);
-//		String email = obj.getProperty("swms.login.email2.xpath");
-//		String pwd = obj.getProperty("swms.login.password.xpath");
-//		
-//		// Get method (the URL is the test environment URL)
-//		driver.get(obj.getProperty("swms.login.url.xpath"));
-//		driver.get("https://link/");
-//		WebElement element = driver.findElement(By.xpath("//div[@class='col-socials']/ul/li[1]/a"));
-//		Actions actions = new Actions(driver);
-//        actions.moveToElement(element);
-//        actions.sendKeys(Keys.ARROW_DOWN).perform();
-//        Thread.sleep(1500);
-//        try {
-//            Thread.sleep(2000);
-//        } catch (InterruptedException e) {
-//            e.printStackTrace();
-//        }
-//        element.click();
-//		lp.login(driver, email, pwd);
-//		
-//		// Setting
-//		String divPath = obj.getProperty("swms.windows.mySettingError.xpath");
-//		String resultPath = obj.getProperty("swms.text.mySettingError.xpath");
-//		myS.setting(driver, input, divPath, resultPath);
-//        
-//		System.out.println("Successful");
-//		Thread.sleep(3000);
-//		driver.quit();	
 		
 		JFrame frame = new JFrame("CN No Not Found");
 		JLabel label = new JLabel("Enter Sample ID: ");
@@ -116,9 +79,6 @@ public class Testing {
 		
         System.out.println("The End");
         
-//		String text = "ht65e23bg89y34y5gvhb";
-//		int countLength = text.length();
-//		System.out.println("Length: " + countLength);
 		
 	}
 
