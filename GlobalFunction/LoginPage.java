@@ -19,7 +19,6 @@ public class LoginPage {
 		WebElement bInput = driver.findElement(By.id("inputPass"));
 		Thread.sleep(1000);
 		bInput.sendKeys(pwd);
-		System.out.println("Password: " + pwd);
 		Thread.sleep(1000);
 		driver.findElement(By.xpath("//button[text()='Log in']")).click();
 		

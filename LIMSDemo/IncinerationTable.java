@@ -108,7 +108,7 @@ public class IncinerationTable extends JFrame {
 		model.setValueAt("Flash Point", 4, 1);
 		model.setValueAt("Flash Point(FP)", 4, 2);
 		model.setValueAt("ASTM D93", 4, 3);
-		model.setValueAt("°C", 4, 4);
+		model.setValueAt("Â°C", 4, 4);
 		
 		model.addRow(new Object[0]);
 		model.setValueAt(false, 5, 0);
@@ -129,7 +129,7 @@ public class IncinerationTable extends JFrame {
 		model.setValueAt("Viscosity", 7, 1);
 		model.setValueAt("Viscosity(VIS)", 7, 2);
 		model.setValueAt("ASTM D2196", 7, 3);
-		model.setValueAt("cP / mPa×s", 7, 4);
+		model.setValueAt("cP / mPaÃ—s", 7, 4);
 		
 		model.addRow(new Object[0]);
 		model.setValueAt(false, 8, 0);
